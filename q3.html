@@ -1,0 +1,9 @@
+<script>
+    let jogadores = [16, 18, 20, 15, 22, 30, 17];
+
+    function filtrarMaiores(idades) {
+        return idades.filter(idade => idade >= 18);
+}
+    let maiores = filtrarMaiores(jogadores);
+        console.log("Jogadores maiores de 18:", ...maiores);
+</script>
